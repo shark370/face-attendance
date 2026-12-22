@@ -1,0 +1,7 @@
+{
+  "start_time": "09:00",
+  "end_time": "09:30",
+  "timezone": "Asia/Kolkata",
+  "non_working_weekdays": [6],
+  "holidays": []
+}
