@@ -6,9 +6,19 @@ An automated attendance system built with React (Vite), FastAPI, OpenCV (Haar Ca
 
 FaceAttend records one check-in per student during a configurable attendance window. After the deadline, the backend marks missing students absent on working days. The dashboard shows current status, attendance history and reports.
 
+![Python](https://img.shields.io/badge/Python-143453?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-006D77?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-3155A6?style=flat-square) ![React](https://img.shields.io/badge/React-534783?style=flat-square) ![C](https://img.shields.io/badge/C-7A3E16?style=flat-square)
+
+## Interface preview
+
+The React dashboard and attendance log use fictional student records. The demo does not use a camera or biometric data.
+
+[View the short walkthrough (MP4)](demo.mp4) · [Open the second view](detail.png)
+
+![FaceAttend screenshot](preview.png)
+
 ## Before you start
 
-Download [face-attendance.zip](https://github.com/shark370/face-attendance/blob/main/face-attendance.zip) and extract it. Open the folder containing `backend`, `c_core`, `frontend` and `ml`.
+Clone this repository or choose **Code → Download ZIP** and extract the archive. Open the folder containing `backend`, `c_core`, `frontend` and `ml`.
 
 This public version excludes face images, trained models, label mappings, attendance logs and executables. Build the C module, capture your own test images and train locally before starting the camera. Use consenting participants only. Keep biometric data private and review recognition errors manually. This prototype is intended for local use.
 
